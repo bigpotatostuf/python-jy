@@ -1,10 +1,10 @@
 due = 50
 while due > 0:
-    print("Amount due:", due)
     coin = int(input("Insert Coin: "))
-    if coin == 25 or coin == 5 or coin == 10:
+    if coin in [5, 10, 25]:
         due -= coin
-
-print("Change Owed:", (0-due))
+    if due > 0:
+        print("Amount due:", due)
+print("Change Owed:", (-due))
         
     
