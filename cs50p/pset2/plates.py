@@ -24,6 +24,8 @@ def is_valid(s):
             num += c
         else:
             letters += c
+    if len(letters) < 2:
+        return False
     return True
     
 
