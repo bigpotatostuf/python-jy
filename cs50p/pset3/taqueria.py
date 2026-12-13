@@ -14,7 +14,7 @@ while True:
     try:
         item = input("Item: ").strip().title()
         price += menu[item]
-        print("Total: $", price, sep='')
+        print(f'Total: ${price:.2f}')
     except EOFError:
         print("Entered ctrl + z + enter, caught by EOFError")
         exit()

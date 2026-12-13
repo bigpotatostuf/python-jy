@@ -6,16 +6,13 @@ while True:
         if x < 0 or y < 0 or x > y:
             continue
 
-        tank = x/y
+        percent = round(x/y * 100)
 
-    except ValueError:
-        continue
-    except ZeroDivisionError:
+    except (ValueError, ZeroDivisionError):
         continue
     else:
         break
     
-percent = round(tank * 100)
 if percent <= 1:
     print("E")
 elif percent >= 99:

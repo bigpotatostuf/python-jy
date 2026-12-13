@@ -35,7 +35,7 @@ while True:
             break
     elif '/' in dt:
         dt = dt.split('/')
-        if dt[0].isnumeric() and (0 <= int(dt[0]) < 13):
+        if dt[0].isnumeric() and (0 < int(dt[0]) < 13) and (0 < int(dt[1]) < 32):
             mnth_number(dt)
             break
         else:
