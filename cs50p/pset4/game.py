@@ -1,10 +1,13 @@
 import random
 while True:
-    level = int(input("Level: "))
-    if level <= 0:
+    try:
+        level = int(input("Level: "))
+        if level <= 0:
+            continue
+        else:
+            break
+    except ValueError:
         continue
-    else:
-        break
 
 target = random.randint(1, level)
 while True:
