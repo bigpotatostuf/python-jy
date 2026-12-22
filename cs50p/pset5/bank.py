@@ -1,8 +1,8 @@
 def main():
-    greet = input().strip().lower()
-    print(value(greet))
+    print(value(input()))
     
 def value(greet):
+    greet = greet.strip().lower()
     if greet.startswith("hello"):
         return 0
     elif greet.startswith('h'):
