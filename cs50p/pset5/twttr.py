@@ -6,7 +6,7 @@ def shorten(text):
     vowels = ['a', 'e', 'i', 'o', 'u']
     output = ""
     for c in text:
-        if c.lower() not in vowels:
+        if c not in vowels:
             output += c
     return output
 
