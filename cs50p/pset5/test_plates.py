@@ -18,7 +18,7 @@ def test_isvalid_letter():
     assert is_valid("hel12") == True
     assert is_valid("1SA56") == False
     assert is_valid("s1230") == False
-    assert is_valid("Csder") == False
+    assert is_valid("Csder") == True
     
     
     
