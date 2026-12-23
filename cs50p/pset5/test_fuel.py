@@ -5,8 +5,11 @@ import pytest
 def test_convert_edge():
     with pytest.raises(ValueError):
         convert("cat/10")
+    with pytest.raises(ValueError):
         convert("11/10")
+    with pytest.raises(ValueError):
         convert("-1/4")
+    with pytest.raises(ValueError):
         convert("1/-7")
     with pytest.raises(ZeroDivisionError):
         convert("1/0")
